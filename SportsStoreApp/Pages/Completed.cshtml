@@ -1,0 +1,15 @@
+﻿@page
+
+<div class="text-center p-4">
+    <h2>Thanks!</h2>
+    <p>Thanks for placing order #@Model.OrderId</p>
+    <p>We'll ship your goods as soon as possible.</p>
+    <a asp-controller="Home" class="btn btn-primary">
+        Return to Store
+    </a>
+</div>
+
+@functions {
+    [BindProperty(SupportsGet = true)]
+    public string? OrderId { get; set; }
+}
